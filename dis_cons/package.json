@@ -1,0 +1,22 @@
+{
+  "name": "dis-cons-performance-testing",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Performance testing suite for dis-cons combinatorics function",
+  "scripts": {
+    "test": "node dis-cons.js",
+    "benchmark": "node benchmark.js",
+    "benchmark-gc": "node --expose-gc benchmark.js",
+    "benchmark-js": "node benchmarkjs.js",
+    "benchmark-compare": "node benchmark-comparison.js",
+    "profile": "node --prof benchmark.js",
+    "profile-analyze": "node --prof-process isolate-*.log > profile-analysis.txt && cat profile-analysis.txt",
+    "stress-test": "node stress-test.js"
+  },
+  "keywords": ["performance", "benchmark", "combinatorics", "mathematics"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "benchmark": "^2.1.4"
+  }
+} 
